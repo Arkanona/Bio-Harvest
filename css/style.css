@@ -1,0 +1,180 @@
+/* Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+
+/* Général */
+
+*{
+    margin: 0;
+    scroll-behavior: smooth;
+}
+
+.container-max {
+    max-width: 1440px;
+    margin: auto;
+}
+
+:root {
+
+    --black:#000000;
+    --white:#fff;
+    --grey:#7A7A7A;
+    --green:#14532D;
+    --lightgreen:#F0FDF4;
+    --wood:#DEB887;
+    --fontopen: Open sans, serif;
+    --fontcrimson:Crimson Text, serif;
+}
+
+a {
+    text-decoration: none;
+    font-family: var(--fontopen);
+    color: var(--white);
+}
+
+img {
+    object-fit: cover;
+    width: 100%;
+}
+
+h1, h2 {
+    font-family: var(--fontcrimson);
+    font-size: 35px;
+    font-weight: 600;
+}
+
+li {
+    list-style: none;
+}
+
+p {
+    font-family: var(--fontopen);
+}
+
+/* Header */
+
+header {
+    background-color: var(--green);
+
+    div {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 10px 15px;
+
+        > div {
+            #logo {
+                display: flex;
+
+                i {
+                color: var(--white);
+                font-size: 50px;
+                }
+
+                h2 {
+                    color: var(--white);
+                    font-size: 32px;
+                }
+            }
+        } 
+
+        nav {
+
+            ul {
+                display: flex;
+                gap: 20px;
+
+                li {
+
+                    a{
+                        transition: all 0.3s ease-in-out;
+
+                        &:hover {
+                            transition: all 0.3s ease-in-out;
+                            color: var(--wood);
+
+                        }
+                    }
+                }
+            }
+        }
+
+        > a {
+            display: none;
+        }
+    }
+}
+
+/* Queries */
+
+@media screen and (max-width:1024px) {
+    
+    header {
+
+        div {
+
+            nav {
+
+                ul {
+                    li {
+
+                        a {
+                            display: none;
+                        }
+                    }
+                }
+
+            }
+
+            > a {
+                display: flex;
+                transition: all 0.3s ease-in-out;
+
+                &:hover {
+                    transition: all 0.3s ease-in-out;
+                    color: var(--wood);
+
+                }
+            }
+        }
+    }
+}
+
+@media screen and (max-width:768px) {
+
+    header {
+
+        div {
+
+            > div {
+                
+                #logo {
+                    flex-direction: column;
+                }
+            }
+
+            nav {
+
+                ul {
+                    li {
+
+                        a {
+                            display: none;
+                        }
+                    }
+                }
+
+            }
+            
+            > a {
+                display: flex;
+                transition: all 0.3s ease-in-out;
+
+                &:hover {
+                    transition: all 0.3s ease-in-out;
+                    color: var(--wood);
+
+                }
+            }
+        }
+    }
+}
